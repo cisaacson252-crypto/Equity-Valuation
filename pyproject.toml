@@ -1,0 +1,21 @@
+[project]
+name = "group-project"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Cole Isaacson",email = "cisaacson252@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "streamlit (>=1.56.0,<2.0.0)",
+    "yfinance (>=1.3.0,<2.0.0)",
+    "plotly-express (>=0.4.1,<0.5.0)"
+]
+
+[tool.poetry]
+packages = [{include = "group_project", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
